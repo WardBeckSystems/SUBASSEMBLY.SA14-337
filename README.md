@@ -12,8 +12,8 @@ Ward-Beck Systems sub-assembly SA14-337. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-337`
-- `14-337A`
+- [14-337](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-337/)
+- [14-337A](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-337A/)
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
